@@ -18,7 +18,7 @@
     "codemirror": "^6.0.1",
     "floating-vue": "^5.2.2",
     "interactjs": "^1.10.27",
-    "js-sha256": "^0.11.1",
+    "js-sha256": "^0.12.0",
     "lodash": "^4.17.21",
     "lrc-kit": "github:tranxuanthang/lrc-kit",
     "music-metadata": "^11.12.3",
